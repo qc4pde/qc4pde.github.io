@@ -413,6 +413,16 @@ nav.primary a.current {
 
 .person a { font-size: 0.85rem; }
 
+/* Compact member list on the home page: narrower columns, tighter rows */
+.people.compact {
+  grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+  gap: 1.1rem 1.5rem;
+  margin-top: 2rem;
+}
+.people.compact .name { font-size: 0.98rem; line-height: 1.25; margin-bottom: 0.15rem; }
+.people.compact .affil { font-size: 0.82rem; line-height: 1.3; }
+.people.compact a { font-size: 0.8rem; }
+
 /* ---------- Speaker list (compact) ---------- */
 .speaker-list {
   list-style: none;
