@@ -27,6 +27,7 @@ publishes the site within a minute or two.
 ```
 qc4pde.github.io/
 ├── index.html                  ← Landing page (mission, committees, events, members, join)
+├── _data/calendar.yml          ← Consortium calendar id, read by the meetings and join pages
 ├── charter/
 │   ├── index.md                ← Full charter
 │   └── summary.md              ← Executive summary
@@ -45,6 +46,7 @@ qc4pde.github.io/
 │   ├── index.html              ← All workshops and community events
 │   └── 2026-qce/index.html     ← QC4PDE @ IEEE QCE 2026 (Toronto)
 ├── _layouts/default.html       ← Layout for all Markdown pages
+├── .github/ISSUE_TEMPLATE/calendar-request.yml  ← Issue form for calendar event requests
 └── assets/
     ├── css/style.css           ← Shared stylesheet
     └── img/people/             ← Headshots
@@ -115,6 +117,25 @@ The hCaptcha sitekey in that page is public and safe to commit. **Never
 commit the hCaptcha secret.** The check only deters crawlers and casual
 scraping: it runs in the browser, and the encoded details can still be
 decoded from the page source by anyone determined.
+
+### Setting the calendar
+
+The meetings page embeds the consortium Google Calendar, and both the
+meetings page and `meetings/join.html` offer subscribe links. They read
+the calendar id from one place, `_data/calendar.yml`:
+
+```yaml
+id: "...@group.calendar.google.com"
+```
+
+Put the Google Calendar id there and push; both pages show it. While the
+id is empty, the meetings page says the calendar is coming soon and shows
+no subscribe links. The calendar must be public in its Google sharing
+settings for the embed and the iCal address to work.
+
+The meetings page also has a **Request a calendar event** button, which
+opens the issue form in `.github/ISSUE_TEMPLATE/calendar-request.yml`.
+Requests arrive as issues labelled `calendar-request`.
 
 ### Adding an event
 

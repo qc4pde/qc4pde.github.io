@@ -1,0 +1,61 @@
+name: Calendar request
+description: Ask to add, change or remove an event on the QC4PDE consortium calendar.
+title: "Calendar request: "
+labels: [calendar-request]
+body:
+  - type: markdown
+    attributes:
+      value: >-
+        Use this form to ask the QC4PDE calendar editors to add, change or
+        remove an event. Anyone signed in to GitHub can ask, and the request
+        is public.
+  - type: dropdown
+    id: request_kind
+    attributes:
+      label: Kind of request
+      options:
+        - Add
+        - Change
+        - Remove
+      default: 0
+  - type: input
+    id: title
+    attributes:
+      label: Event title
+    validations:
+      required: true
+  - type: dropdown
+    id: event_type
+    attributes:
+      label: Event type
+      options:
+        - Meeting
+        - Committee meeting
+        - Funding call
+        - Call for papers
+        - Deadline
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: date
+    attributes:
+      label: Date (YYYY-MM-DD)
+    validations:
+      required: true
+  - type: input
+    id: start
+    attributes:
+      label: Start time and time zone, or all-day
+  - type: input
+    id: end
+    attributes:
+      label: End time or duration
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+  - type: input
+    id: link
+    attributes:
+      label: Link (optional)

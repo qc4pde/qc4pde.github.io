@@ -10,6 +10,19 @@ meetings, open to anyone; see the [committee pages](../committees/index.md).
 
 **Meeting link:** [get the Zoom link](join.html) (complete a quick CAPTCHA)
 
+## Calendar
+
+{% assign cal_id = site.data.calendar.id | strip %}
+{% if cal_id != "" %}
+<iframe class="calendar-embed" src="https://calendar.google.com/calendar/embed?src={{ cal_id | url_encode }}&amp;ctz=America%2FNew_York" title="QC4PDE consortium calendar, times in US Eastern time" loading="lazy"></iframe>
+
+<p><a href="https://calendar.google.com/calendar/render?cid={{ cal_id | url_encode }}">Add to Google Calendar</a> · <a href="https://calendar.google.com/calendar/ical/{{ cal_id | url_encode }}/public/basic.ics">iCal address for Outlook, Apple Calendar and other apps</a></p>
+{% else %}
+<p>The consortium calendar is coming soon.</p>
+{% endif %}
+
+<p><a class="btn" href="https://github.com/qc4pde/qc4pde.github.io/issues/new?template=calendar-request.yml">Request a calendar event</a></p>
+
 
 ## Upcoming Meetings & Past Minutes
 
