@@ -11,6 +11,10 @@ title: "Software & Tooling"
 
 * Xinfeng Gao, University of Virginia, [contact]
 
+## Meetings
+
+Working meetings are open to anyone: [get the Zoom link](../../meetings/join.html#software) (complete a quick CAPTCHA).
+
 
 ## Purpose 
 

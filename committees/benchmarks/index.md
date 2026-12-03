@@ -10,6 +10,10 @@ title: "Benchmarks & Stewardship"
 
 * Melvina Quartey, Rensselaer Polytechnic Institute, [contact]
 
+## Meetings
+
+Working meetings are open to anyone: [get the Zoom link](../../meetings/join.html#benchmarks) (complete a quick CAPTCHA).
+
 
 ## Purpose
 

@@ -101,17 +101,31 @@ Each committee page has a **Status** section linking to dated update docs
 each update and link it from both the committee page and that meeting's
 agenda.
 
-### Changing the Zoom link
+### Changing the Zoom links
 
-`meetings/join.html` stores the meeting details as base64-encoded HTML in
-`MEETING_INFO`, so the URL and passcode aren't in the page as plain text. To
-change them, encode the new HTML block and replace the string:
+`meetings/join.html` lists every meeting's Zoom details behind one CAPTCHA.
+Its script has two parts:
+
+- **`ROOMS`**: one entry per Zoom room, each the room's details as
+  base64-encoded HTML, so URLs and passcodes aren't in the page as plain
+  text.
+- **`MEETINGS`**: one entry per meeting (monthly meeting and each
+  committee), naming the room it uses. Meetings sharing a room are shown
+  together. The `id` is the page anchor, so `join.html#software` jumps to
+  the Software & Tooling details; committee pages link there.
+
+To change a room's link or passcode, encode the new HTML block and replace
+that room's string:
 
 ```bash
-python3 -c 'import base64,sys; print(base64.b64encode(sys.stdin.read().encode()).decode())' <<'EOF'
+python3 -c 'import base64,sys; print(base64.b64encode(sys.stdin.read().strip().encode()).decode())' <<'EOF'
 <p><a href="https://...">Join Zoom Meeting</a></p><p>Meeting ID: ...<br>Passcode: ...</p>
 EOF
 ```
+
+To give a committee its own Zoom, add a room (e.g. `software: "..."`) to
+`ROOMS` and change that committee's `room` in `MEETINGS`. To add a meeting,
+add an entry to `MEETINGS`.
 
 The hCaptcha sitekey in that page is public and safe to commit. **Never
 commit the hCaptcha secret.** The check only deters crawlers and casual

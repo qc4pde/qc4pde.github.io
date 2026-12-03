@@ -10,7 +10,11 @@ title: "Steering & Outreach"
 
 * Kalyan C. Gottiparthi, Oak Ridge National Lab, [contact]
 
-The co-chairs of the Steering & Outreach Committee also serve as the co-chairs for the QC4PDE consortium at large. As activities may require, further sub-committees of the Steering & Outreach committee may form and have their own chairs. 
+The co-chairs of the Steering & Outreach Committee also serve as the co-chairs for the QC4PDE consortium at large. As activities may require, further sub-committees of the Steering & Outreach committee may form and have their own chairs.
+
+## Meetings
+
+Working meetings are open to anyone: [get the Zoom link](../../meetings/join.html#steering) (complete a quick CAPTCHA).
 
 
 ## Purpose 

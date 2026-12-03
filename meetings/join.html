@@ -1,16 +1,16 @@
 ---
-title: Meeting Link
+title: Meeting Links
 ---
 <script src="https://js.hcaptcha.com/1/api.js" async defer></script>
 
 <div style="max-width:none; text-align:center;">
-  <h1>QC4PDE Meeting Link</h1>
+  <h1>QC4PDE Meeting Links</h1>
 
-  <p>Complete the CAPTCHA, then select <strong>Show meeting link</strong>.</p>
+  <p>Complete the CAPTCHA, then select <strong>Show meeting links</strong>.</p>
 
   <form id="captcha-form">
     <div class="h-captcha" style="display:inline-block;" data-sitekey="15f0b504-ccc6-4324-8744-a4aa08320768"></div>
-    <p><button type="submit" class="btn">Show meeting link</button></p>
+    <p><button type="submit" class="btn">Show meeting links</button></p>
   </form>
 
   <p id="captcha-message" role="alert"></p>
@@ -24,8 +24,46 @@ title: Meeting Link
 </div>
 
 <script>
-  // Encoded so the Zoom URL and passcode are not in the page as plain text.
-  const MEETING_INFO = "PHA+PGEgaHJlZj0iaHR0cHM6Ly92aXJnaW5pYS56b29tLnVzL2ovOTU0NTM0NzM3NDE/cHdkPWNyWXlBa3BhZ1RuUmY2SWV1dHV2dVV5YUxtV1g2ci4xIj5Kb2luIFpvb20gTWVldGluZzwvYT48L3A+PHA+TWVldGluZyBJRDogOTU0IDUzNDcgMzc0MTxicj5QYXNzY29kZTogMTk4ODUyPC9wPjxwPk9uZSB0YXAgbW9iaWxlPGJyPisxMzEyNjI2Njc5OSwsOTU0NTM0NzM3NDEjIFVTIChDaGljYWdvKTxicj4rMTQ3MDI1MDkzNTgsLDk1NDUzNDczNzQxIyBVUyAoQXRsYW50YSk8L3A+PHA+Sm9pbiBieSBTSVA8YnI+OTU0NTM0NzM3NDFAem9vbWNyYy5jb208YnI+UGFzc2NvZGU6IDE5ODg1MjwvcD4=";
+  // Zoom rooms, base64-encoded so URLs and passcodes are not in the page as
+  // plain text. See the README ("Changing the Zoom link") for how to encode.
+  const ROOMS = {
+    consortium: "PHA+PGEgaHJlZj0iaHR0cHM6Ly92aXJnaW5pYS56b29tLnVzL2ovOTQ4NzkzNTU2OTY/cHdkPVR6R2VwU1BnSDQxQUd5bnFRTm1sQnNWMWxGeW5Edy4xIj5Kb2luIFpvb20gTWVldGluZzwvYT48L3A+PHA+TWVldGluZyBJRDogOTQ4IDc5MzUgNTY5Njxicj5QYXNzY29kZTogMDQ3ODQ5PC9wPjxwPk9uZSB0YXAgbW9iaWxlPGJyPisxMzAxNzE1ODU5MiwsOTQ4NzkzNTU2OTYjIFVTIChXYXNoaW5ndG9uIERDKTxicj4rMTMxMjYyNjY3OTksLDk0ODc5MzU1Njk2IyBVUyAoQ2hpY2Fnbyk8L3A+PHA+Sm9pbiBieSBTSVA8YnI+OTQ4NzkzNTU2OTZAem9vbWNyYy5jb208YnI+UGFzc2NvZGU6IDA0Nzg0OTwvcD4=",
+  };
+
+  // Each meeting names the room it uses. Meetings that share a room are shown
+  // together; give a meeting its own room by adding one above and changing
+  // its `room`. The `id` is the anchor, e.g. join.html#software.
+  const MEETINGS = [
+    { id: "monthly",    name: "Monthly consortium meeting",           room: "consortium" },
+    { id: "steering",   name: "Steering & Outreach committee",        room: "consortium" },
+    { id: "benchmarks", name: "Benchmarks & Stewardship committee",   room: "consortium" },
+    { id: "software",   name: "Software & Tooling committee",         room: "consortium" },
+  ];
+
+  function renderMeetings(container) {
+    const groups = new Map();
+    for (const m of MEETINGS) {
+      if (!groups.has(m.room)) groups.set(m.room, []);
+      groups.get(m.room).push(m);
+    }
+    for (const [room, meetings] of groups) {
+      const section = document.createElement('section');
+      section.style.margin = '2rem 0';
+      const heading = document.createElement('h2');
+      meetings.forEach((m, i) => {
+        if (i > 0) heading.appendChild(document.createElement('br'));
+        const name = document.createElement('span');
+        name.id = m.id;
+        name.textContent = m.name;
+        heading.appendChild(name);
+      });
+      section.appendChild(heading);
+      const details = document.createElement('div');
+      details.innerHTML = atob(ROOMS[room]);
+      section.appendChild(details);
+      container.appendChild(section);
+    }
+  }
 
   document.getElementById('captcha-form').addEventListener('submit', (e) => {
     e.preventDefault();
@@ -36,8 +74,10 @@ title: Meeting Link
     }
     message.textContent = '';
     const info = document.getElementById('meeting-info');
-    info.innerHTML = atob(MEETING_INFO);
+    renderMeetings(info);
     info.hidden = false;
     e.target.hidden = true;
+    const target = location.hash && document.getElementById(location.hash.slice(1));
+    if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
   });
 </script>
