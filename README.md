@@ -128,7 +128,11 @@ the calendar id from one place, `_data/calendar.yml`:
 id: "...@group.calendar.google.com"
 ```
 
-Put the Google Calendar id there and push; both pages show it. While the
+Put the Google Calendar id there and push; both pages show it. Outlook
+users subscribe by copying the iCal address shown on the meetings page;
+opening the downloaded `.ics` file instead imports a copy that never
+updates. Keep the Zoom link and passcode out of event details, since the
+calendar is public; point events to `meetings/join.html` instead. While the
 id is empty, the meetings page says the calendar is coming soon and shows
 no subscribe links. The calendar must be public in its Google sharing
 settings for the embed and the iCal address to work.

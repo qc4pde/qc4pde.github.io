@@ -16,7 +16,16 @@ meetings, open to anyone; see the [committee pages](../committees/index.md).
 {% if cal_id != "" %}
 <iframe class="calendar-embed" src="https://calendar.google.com/calendar/embed?src={{ cal_id | url_encode }}&amp;ctz=America%2FNew_York" title="QC4PDE consortium calendar, times in US Eastern time" loading="lazy"></iframe>
 
-<p><a href="https://calendar.google.com/calendar/render?cid={{ cal_id | url_encode }}">Add to Google Calendar</a> · <a href="https://calendar.google.com/calendar/ical/{{ cal_id | url_encode }}/public/basic.ics">iCal address for Outlook, Apple Calendar and other apps</a></p>
+{% capture ical_url %}https://calendar.google.com/calendar/ical/{{ cal_id | url_encode }}/public/basic.ics{% endcapture %}
+<p><strong>Google Calendar:</strong> <a href="https://calendar.google.com/calendar/render?cid={{ cal_id | url_encode }}">Add to Google Calendar</a></p>
+
+<p><strong>Apple Calendar:</strong> <a href="{{ ical_url | replace_first: 'https://', 'webcal://' }}">Subscribe in Apple Calendar</a></p>
+
+<p><strong>Outlook and other apps:</strong> copy this address and add it with <em>Add calendar → Subscribe from web</em> (Outlook on the web and new Outlook) or <em>Add Calendar → From Internet</em> (classic Outlook):</p>
+
+<p><input type="text" readonly value="{{ ical_url }}" onfocus="this.select()" aria-label="Calendar subscription address" style="width:100%; font-family:var(--mono, monospace); font-size:0.85rem; padding:0.4rem;"></p>
+
+<p><em>Don't download and open the .ics file: that makes a one-time copy that never updates. Subscribed calendars outside Google can take a few hours to show changes, so check this page for last-minute updates.</em></p>
 {% else %}
 <p>The consortium calendar is coming soon.</p>
 {% endif %}
