@@ -20,7 +20,7 @@ committee working meetings (complete a quick CAPTCHA)
 **Agenda input:** have an item or update for the next meeting? Add it to the
 forum issue (members only).
 
-{% include agenda-input.html agenda=next_agenda %}
+{% include meeting-agenda.html agenda=next_agenda %}
 {% endif %}
 
 ## Calendar

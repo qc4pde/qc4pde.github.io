@@ -1,22 +1,22 @@
 {%- comment -%}
 Link to the forum issue that collects agenda input for one meeting.
 
-Use on an agenda page:      {% include agenda-input.html %}
-Use for another agenda:     {% include agenda-input.html agenda=some_page %}
+Use on an agenda page:      {% include meeting-agenda.html %}
+Use for another agenda:     {% include meeting-agenda.html agenda=some_page %}
 
-Set `agenda_issue: <number>` in the agenda's front matter once the chair has
+Set `meeting_agenda_issue: <number>` in the agenda's front matter once the chair has
 opened the issue in qc4pde/forum. Until then the link searches the forum's
 `meeting-agenda` issues for the meeting date. The date comes from the file name
 (YYYY-MM-DD-agenda.md).
 {%- endcomment -%}
 {%- assign ag = include.agenda | default: page -%}
 {%- assign ag_date = ag.name | slice: 0, 10 -%}
-{%- if ag.agenda_issue -%}
-  {%- capture ag_url -%}https://github.com/qc4pde/forum/issues/{{ ag.agenda_issue }}{%- endcapture -%}
+{%- if ag.meeting_agenda_issue -%}
+  {%- capture ag_url -%}https://github.com/qc4pde/forum/issues/{{ ag.meeting_agenda_issue }}{%- endcapture -%}
 {%- else -%}
   {%- capture ag_url -%}https://github.com/qc4pde/forum/issues?q=is%3Aissue%20label%3Ameeting-agenda%20{{ ag_date }}{%- endcapture -%}
 {%- endif -%}
 <p><a class="btn" href="{{ ag_url }}">Add agenda items for {{ ag_date }}</a></p>
-<p><em>Opens the meeting's agenda-input issue in the members-only
+<p><em>Opens this meeting's meeting-agenda issue in the members-only
 <a href="https://github.com/qc4pde/forum">QC4PDE forum</a> on GitHub. Sign in
 and leave a comment there.</em></p>
