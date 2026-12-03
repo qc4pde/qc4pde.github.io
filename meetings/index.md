@@ -11,6 +11,18 @@ meetings, open to anyone; see the [committee pages](../committees/index.md).
 **Meeting links:** [get the Zoom links](join.html) for the monthly meeting and
 committee working meetings (complete a quick CAPTCHA)
 
+{% comment %}Next meeting: the earliest agenda dated today or later (as of the last site build).{% endcomment %}
+{% assign today = site.time | date: "%Y-%m-%d" %}
+{% assign next_agenda = nil %}
+{% assign agendas = site.pages | where_exp: "p", "p.path contains 'meetings/'" | where_exp: "p", "p.name contains '-agenda.md'" | sort: "name" %}
+{% for p in agendas %}{% assign d = p.name | slice: 0, 10 %}{% if d >= today %}{% assign next_agenda = p %}{% break %}{% endif %}{% endfor %}
+{% if next_agenda %}
+**Agenda input:** have an item or update for the next meeting? Add it to the
+forum issue (members only).
+
+{% include agenda-input.html agenda=next_agenda %}
+{% endif %}
+
 ## Calendar
 
 {% assign cal_id = site.data.calendar.id | strip %}
