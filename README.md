@@ -83,13 +83,13 @@ qc4pde.github.io/
 2. Add a row at the top of the table in `meetings/index.md`.
 3. In the members-only [forum](https://github.com/qc4pde/forum), open an
    issue from the **Meeting agenda input** template ("YYYY-MM-DD Meeting —
-   agenda input", labelled `agenda`) so members can add or flag items. The
+   agenda input", labelled `meeting-agenda`) so members can add or flag items. The
    chair updates the agenda by the morning of the meeting and closes the
    issue once the minutes are posted.
 4. Put the new issue's number in the agenda's front matter
    (`agenda_issue: 2`). The agenda page and the Meetings page then link
    straight to it. Until it is set, they link to a search of the forum's
-   `agenda` issues for that date. Keep {% raw %}`{% include agenda-input.html %}`{% endraw %}
+   `meeting-agenda` issues for that date. Keep {% raw %}`{% include agenda-input.html %}`{% endraw %}
    under the agenda's heading; remove it from past agendas if you like.
 
 ### After a meeting
