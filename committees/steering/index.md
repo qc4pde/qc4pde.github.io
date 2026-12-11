@@ -42,6 +42,7 @@ Activities may include but are not limited to:
 
 ## Status
 
+* [Updates & next steps](updates_2026-12-11.md) (2026-12-11)
 * [Updates & next steps](updates_2026-11-20.md) (2026-11-20)
 
 
