@@ -1,3 +1,7 @@
+---
+# Front matter so Jekyll fills in the copyright year; no layout.
+layout: null
+---
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -141,7 +145,7 @@
           Submissions are managed via <strong>EasyChair</strong>. Papers should follow the IEEE QCE workshop paper guidelines.
         </p>
         <div class="cta-row">
-          <a class="btn" href="https://easychair.org/conferences/?conf=qce26" target="_blank" id="easychair-link">Submit via EasyChair →</a>
+          <a class="btn" href="https://easychair.org/conferences/?conf=qce26" target="_blank" rel="noopener" id="easychair-link">Submit via EasyChair →</a>
           <a class="btn btn-outline" href="https://qce.quantum.ieee.org/2026/submission-deadlines/" target="_blank" rel="noopener">QCE 2026 deadlines ↗</a>
         </div>
         <p style="font-size:0.88rem; color:var(--ink-mute); margin-top:1rem;"><em>EasyChair submission link is active. After logging to the EasyChair portal, under "Author", select "New Submission" from the top toolbar, and select "QCE26 Workshop on QC for PDEs: Algorithms, Applications & Challenges" as the "Track".</em></p>
@@ -467,7 +471,6 @@
         <ul>
           <li><a href="#cfp">Call for papers</a></li>
           <li><a href="#dates">Dates</a></li>
-          <li><a href="#speakers">Speakers</a></li>
           <li><a href="#program">Program</a></li>
           <li><a href="#organizers">Organizers</a></li>
           <li><a href="#feedback">Feedback</a></li>
@@ -484,7 +487,7 @@
       </div>
     </div>
     <div class="copyright">
-      <span>© 2026 QC4PDE Consortium</span>
+      {% include copyright.html %}
       <span>Source on <a href="https://github.com/qc4pde/qc4pde.github.io">GitHub</a></span>
     </div>
   </div>

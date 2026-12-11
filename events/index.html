@@ -1,3 +1,7 @@
+---
+# Front matter so Jekyll fills in the copyright year; no layout.
+layout: null
+---
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -37,6 +41,25 @@
 
 <section>
   <div class="wrap">
+    <span class="eyebrow">2027</span>
+
+    <div class="editions">
+
+      <div class="edition">
+        <div class="yr">USACM</div>
+        <div class="ed-meta">
+          <strong>Quantum computing minisymposia @ USNCCM19</strong><br>
+          July 25-29, 2027 · Pasadena, California
+        </div>
+        <div><a href="https://usnccm19.usacm.org/congress-minisymposia" class="status upcoming">Upcoming</a></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
     <span class="eyebrow">2026</span>
 
     <div class="editions">
@@ -47,7 +70,7 @@
           <strong>QC4PDE Workshop @ IEEE QCE 2026</strong><br>
           September 13, 2026 · Metro Toronto Convention Centre, Toronto, Canada
         </div>
-        <div><a href="2026-qce/index.html" class="status live">Live →</a></div>
+        <div><a href="2026-qce/index.html" class="status archived">Past</a></div>
       </div>
     <!-- </div> -->
 
@@ -127,7 +150,7 @@
         </ul>
       </div>
       <div>
-        <h4>Current edition</h4>
+        <h4>QC4PDE @ IEEE QCE 2026</h4>
         <ul>
           <li><a href="2026-qce/index.html">QC4PDE 2026</a></li>
           <li><a href="2026-qce/index.html#cfp">Call for papers</a></li>
@@ -137,7 +160,7 @@
       </div>
     </div>
     <div class="copyright">
-      <span>© 2026 QC4PDE Consortium</span>
+      {% include copyright.html %}
       <span>Source on <a href="https://github.com/qc4pde/qc4pde.github.io">GitHub</a></span>
     </div>
   </div>

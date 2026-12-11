@@ -7,7 +7,7 @@ title: "Meetings"
 {% comment %}Latest agenda: the earliest agenda dated today or later (as of the
 last site build), or the newest agenda if none is upcoming.{% endcomment %}
 {% assign today = site.time | date: "%Y-%m-%d" %}
-{% assign agendas = site.pages | where_exp: "p", "p.path contains 'meetings/'" | where_exp: "p", "p.name contains '-agenda.md'" | sort: "name" %}
+{% assign agendas = site.pages | where_exp: "p", "p.dir == '/meetings/'" | where_exp: "p", "p.name contains '-agenda.md'" | sort: "name" %}
 {% assign latest_agenda = agendas | last %}
 {% for p in agendas %}{% assign d = p.name | slice: 0, 10 %}{% if d >= today %}{% assign latest_agenda = p %}{% break %}{% endif %}{% endfor %}
 {% if latest_agenda %}
