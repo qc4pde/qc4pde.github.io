@@ -95,8 +95,9 @@ qc4pde.github.io/
    `meeting-agenda` issues for that date. Keep {% raw %}`{% include meeting-agenda.html %}`{% endraw %}
    under the agenda's heading; remove it from past agendas if you like.
    The Meetings page's "Latest meeting agenda" button picks up the new
-   agenda by itself: it shows the earliest agenda dated today or later, as
-   of the last site build.
+   agenda by itself: it shows the earliest agenda dated after the day of
+   the last site build. On meeting day it already shows the next meeting;
+   if it doesn't, check that the next agenda file exists and push.
 
 ### After a meeting
 

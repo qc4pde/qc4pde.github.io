@@ -4,12 +4,13 @@ title: "Meetings"
 
 # QC4PDE Meetings
 
-{% comment %}Latest agenda: the earliest agenda dated today or later (as of the
-last site build), or the newest agenda if none is upcoming.{% endcomment %}
+{% comment %}Latest agenda: the earliest agenda dated after today (as of the last
+site build), or the newest agenda if none is upcoming. On meeting day it
+already shows the next meeting, since the minutes are posted that day.{% endcomment %}
 {% assign today = site.time | date: "%Y-%m-%d" %}
 {% assign agendas = site.pages | where_exp: "p", "p.dir == '/meetings/'" | where_exp: "p", "p.name contains '-agenda.md'" | sort: "name" %}
 {% assign latest_agenda = agendas | last %}
-{% for p in agendas %}{% assign d = p.name | slice: 0, 10 %}{% if d >= today %}{% assign latest_agenda = p %}{% break %}{% endif %}{% endfor %}
+{% for p in agendas %}{% assign d = p.name | slice: 0, 10 %}{% if d > today %}{% assign latest_agenda = p %}{% break %}{% endif %}{% endfor %}
 {% if latest_agenda %}
 {% assign latest_date = latest_agenda.name | slice: 0, 10 %}
 <p><a class="btn" href="{{ latest_agenda.url | relative_url }}">Latest meeting agenda ({{ latest_date | date: "%a %Y-%m-%d" }})</a></p>
