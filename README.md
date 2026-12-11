@@ -87,10 +87,13 @@ qc4pde.github.io/
    chair updates the agenda by the morning of the meeting and closes the
    issue once the minutes are posted.
 4. Put the new issue's number in the agenda's front matter
-   (`meeting_agenda_issue: 2`). The agenda page and the Meetings page then link
-   straight to it. Until it is set, they link to a search of the forum's
+   (`meeting_agenda_issue: 2`). The agenda page's "Add agenda items" button
+   then links straight to it. Until it is set, it links to a search of the forum's
    `meeting-agenda` issues for that date. Keep {% raw %}`{% include meeting-agenda.html %}`{% endraw %}
    under the agenda's heading; remove it from past agendas if you like.
+   The Meetings page's "Latest meeting agenda" button picks up the new
+   agenda by itself: it shows the earliest agenda dated today or later, as
+   of the last site build.
 
 ### After a meeting
 

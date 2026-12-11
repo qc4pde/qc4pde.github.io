@@ -4,24 +4,23 @@ title: "Meetings"
 
 # QC4PDE Meetings
 
+{% comment %}Latest agenda: the earliest agenda dated today or later (as of the
+last site build), or the newest agenda if none is upcoming.{% endcomment %}
+{% assign today = site.time | date: "%Y-%m-%d" %}
+{% assign agendas = site.pages | where_exp: "p", "p.path contains 'meetings/'" | where_exp: "p", "p.name contains '-agenda.md'" | sort: "name" %}
+{% assign latest_agenda = agendas | last %}
+{% for p in agendas %}{% assign d = p.name | slice: 0, 10 %}{% if d >= today %}{% assign latest_agenda = p %}{% break %}{% endif %}{% endfor %}
+{% if latest_agenda %}
+{% assign latest_date = latest_agenda.name | slice: 0, 10 %}
+<p><a class="btn" href="{{ latest_agenda.url | relative_url }}">Latest meeting agenda ({{ latest_date | date: "%a %Y-%m-%d" }})</a></p>
+{% endif %}
+
 The full consortium meets monthly, generally but not always on the 2nd Friday
 of the month at 11am Eastern Time. Each committee also runs its own working
 meetings, open to anyone; see the [committee pages](../committees/index.md).
 
 **Meeting links:** [get the Zoom links](join.html) for the monthly meeting and
 committee working meetings (complete a quick CAPTCHA)
-
-{% comment %}Next meeting: the earliest agenda dated today or later (as of the last site build).{% endcomment %}
-{% assign today = site.time | date: "%Y-%m-%d" %}
-{% assign next_agenda = nil %}
-{% assign agendas = site.pages | where_exp: "p", "p.path contains 'meetings/'" | where_exp: "p", "p.name contains '-agenda.md'" | sort: "name" %}
-{% for p in agendas %}{% assign d = p.name | slice: 0, 10 %}{% if d >= today %}{% assign next_agenda = p %}{% break %}{% endif %}{% endfor %}
-{% if next_agenda %}
-**Agenda input:** have an item or update for the next meeting? Add it to the
-forum issue (members only).
-
-{% include meeting-agenda.html agenda=next_agenda %}
-{% endif %}
 
 ## Calendar
 
