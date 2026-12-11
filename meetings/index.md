@@ -49,6 +49,7 @@ committee working meetings (complete a quick CAPTCHA)
 
 | Meeting                       | Agenda  | Minutes |
 | ----------------------------- | ------- | ------- |
+| Fri 2027-01-08                | [agenda](2027-01-08-agenda.md) | [minutes](2027-01-08-minutes.md) |
 | Fri 2026-12-11                | [agenda](2026-12-11-agenda.md) | [minutes](2026-12-11-minutes.md) |
 | Fri 2026-11-20                | [agenda](2026-11-20-agenda.md) | [minutes](2026-11-20-minutes.md) |
 | Fri 2026-10-16                | [agenda](2026-10-16-agenda.md) | [minutes](2026-10-16-minutes.md) |
