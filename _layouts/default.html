@@ -16,7 +16,7 @@
       <a href="{{ '/committees/' | relative_url }}"{% if page.url contains '/committees/' %} class="current"{% endif %}>Committees</a>
       <a href="{{ '/meetings/' | relative_url }}"{% if page.url contains '/meetings/' %} class="current"{% endif %}>Meetings</a>
       <a href="{{ '/events/index.html' | relative_url }}">Events</a>
-      <a href="{{ '/index.html#members' | relative_url }}">Members</a>
+      <a href="{{ '/members/' | relative_url }}"{% if page.url contains '/members/' %} class="current"{% endif %}>Members</a>
       <a href="{{ '/index.html#join' | relative_url }}">Join</a>
     </nav>
   </div>

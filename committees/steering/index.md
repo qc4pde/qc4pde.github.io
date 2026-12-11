@@ -8,7 +8,7 @@ title: "Steering & Outreach"
 
 * Murali Gopalakrishnan Meena, Oak Ridge National Lab, [contact]
 
-* Kalyan C. Gottiparthi, Oak Ridge National Lab, [contact]
+* Kalyana C. Gottiparthi, Oak Ridge National Lab, [contact]
 
 The co-chairs of the Steering & Outreach Committee also serve as the co-chairs for the QC4PDE consortium at large. As activities may require, further sub-committees of the Steering & Outreach committee may form and have their own chairs.
 

@@ -28,6 +28,8 @@ publishes the site within a minute or two.
 qc4pde.github.io/
 ├── index.html                  ← Landing page (mission, committees, events, members, join)
 ├── _data/calendar.yml          ← Consortium calendar id, read by the meetings and join pages
+├── _data/members.yml           ← Member list, read by the Members page and the landing page
+├── members/index.md            ← Members, grouped by sector
 ├── charter/
 │   ├── index.md                ← Full charter
 │   └── summary.md              ← Executive summary
@@ -46,6 +48,7 @@ qc4pde.github.io/
 │   ├── index.html              ← All workshops and community events
 │   └── 2026-qce/index.html     ← QC4PDE @ IEEE QCE 2026 (Toronto)
 ├── _layouts/default.html       ← Layout for all Markdown pages
+├── _includes/                  ← Copyright line, agenda-input button
 ├── .github/ISSUE_TEMPLATE/calendar-request.yml  ← Issue form for calendar event requests
 └── assets/
     ├── css/style.css           ← Shared stylesheet
@@ -188,6 +191,18 @@ avoid case-sensitivity problems on GitHub Pages.
 
 Markdown pages don't need this: the layout uses site-relative paths.
 
+### Adding members
+
+Members are listed in `_data/members.yml`. The Members page and the member
+and institution counts on the landing page are built from it.
+
+1. Check the approved join requests:
+   <https://github.com/qc4pde/join/issues?q=label%3Aapproved>
+2. Add each new person in last-name order, with `name`, `affiliation`, and
+   `sector` (`academia`, `lab` for national and government laboratories, or
+   `industry`). Write affiliations out in full and spelled the same way for
+   everyone from that institution, so the institution count stays right.
+
 ### Member photos
 
 Drop square JPEGs into `assets/img/people/` (e.g. `murali.jpg`). The
@@ -247,6 +262,6 @@ with `<meta http-equiv="refresh" content="0; url=NEW-URL">`.
 
 ## Contact
 
-Main contact: Muralikrishnan Gopalakrishnan Meena, gopalakrishm@ornl.gov
+Main contact: Muralikrishnan Gopalakrishnan Meena
 
 Site issues: https://github.com/qc4pde/qc4pde.github.io/issues

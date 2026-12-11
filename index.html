@@ -25,7 +25,7 @@ layout: null
       <a href="meetings/">Meetings</a>
       <a href="events/index.html">Events</a>
       <a href="#join">Join</a>
-      <a href="#members">Members</a>
+      <a href="members/">Members</a>
     </nav>
   </div>
 </header>
@@ -129,7 +129,7 @@ layout: null
       <div class="topic">
         <h3><a href="committees/steering/">Steering &amp; Outreach</a></h3>
         <p>Coordinates the consortium: all-consortium meetings, workshops and events, outreach to similar groups, funding calls, and new members.</p>
-        <p style="font-size:0.85rem; color:var(--ink-mute);">Co-chairs: Murali Gopalakrishnan Meena, Kalyan C. Gottiparthi</p>
+        <p style="font-size:0.85rem; color:var(--ink-mute);">Co-chairs: Murali Gopalakrishnan Meena, Kalyana C. Gottiparthi</p>
       </div>
       <div class="topic">
         <h3><a href="committees/benchmarks/">Benchmarks &amp; Stewardship</a></h3>
@@ -189,67 +189,10 @@ layout: null
     <div class="two-col">
       <div><span class="eyebrow">Members</span><h2>Consortium members</h2></div>
       <div>
-        <p class="lead">QC4PDE brings together researchers from national laboratories, industry, and academia.</p>
-      </div>
-    </div>
-
-    <div class="people compact">
-      <div class="person">
-        <div class="name">Mohammad Alhawwary</div>
-        <div class="affil">GE Aerospace</div>
-      </div>
-      <div class="person">
-        <div class="name">Hessam Babaee</div>
-        <div class="affil">University of Pittsburgh</div>
-      </div>
-      <div class="person">
-        <div class="name">Steve Bush</div>
-        <div class="affil">GE Aerospace</div>
-      </div>
-      <div class="person">
-        <div class="name">Callum W. Duncan</div>
-        <div class="affil">Aegiq Ltd.</div>
-      </div>
-      <div class="person">
-        <div class="name">Esam El-Araby</div>
-        <div class="affil">University of Kansas</div>
-      </div>
-      <div class="person">
-        <div class="name">Andrew Gallo</div>
-        <div class="affil">GE Aerospace Research</div>
-      </div>
-      <div class="person">
-        <div class="name">Xinfeng Gao</div>
-        <div class="affil">University of Virginia</div>
-      </div>
-      <div class="person">
-        <div class="name">Murali Gopalakrishnan Meena</div>
-        <div class="affil">Oak Ridge National Laboratory</div>
-        <a href="mailto:gopalakrishm@ornl.gov">gopalakrishm@ornl.gov</a>
-      </div>
-      <div class="person">
-        <div class="name">Kalyana C. Gottiparthi</div>
-        <div class="affil">Oak Ridge National Laboratory</div>
-      </div>
-      <div class="person">
-        <div class="name">Chao Lu</div>
-        <div class="affil">Oak Ridge National Laboratory</div>
-      </div>
-      <div class="person">
-        <div class="name">Melvina Quartey</div>
-        <div class="affil">Rensselaer Polytechnic Institute</div>
-      </div>
-      <div class="person">
-        <div class="name">Pooja Rao</div>
-        <div class="affil">NVIDIA Corporation</div>
-      </div>
-      <div class="person">
-        <div class="name">Yan Wang</div>
-        <div class="affil">Georgia Institute of Technology</div>
-      </div>
-      <div class="person">
-        <div class="name">Lucy Zhang</div>
-        <div class="affil">Rensselaer Polytechnic Institute</div>
+        {%- assign members = site.data.members -%}
+        {%- assign institutions = members | map: "affiliation" | uniq %}
+        <p class="lead">QC4PDE brings together {{ members.size }} researchers from {{ institutions.size }} institutions across national laboratories, industry, and academia.</p>
+        <p><a class="btn btn-outline" href="members/">See all members →</a></p>
       </div>
     </div>
   </div>
@@ -273,7 +216,7 @@ layout: null
           <li><a href="meetings/">Meetings</a></li>
           <li><a href="events/index.html">Events</a></li>
           <li><a href="#join">Join</a></li>
-          <li><a href="#members">Members</a></li>
+          <li><a href="members/">Members</a></li>
         </ul>
       </div>
       <div>

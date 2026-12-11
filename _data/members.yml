@@ -1,0 +1,94 @@
+# Consortium members, shown on members/index.md and counted on the landing page.
+# Keep the list sorted by last name.
+# sector: academia | lab (national and government laboratories) | industry
+#
+# New members come from approved join requests:
+# https://github.com/qc4pde/join/issues?q=label%3Aapproved
+
+- name: Mohammad Alhawwary
+  affiliation: GE Aerospace
+  sector: industry
+- name: Hessam Babaee
+  affiliation: University of Pittsburgh
+  sector: academia
+- name: Sachin S. Bharadwaj
+  affiliation: New York University
+  sector: academia
+- name: Steve Bush
+  affiliation: GE Aerospace
+  sector: industry
+- name: Reuben Demirdjian
+  affiliation: U.S. Naval Research Laboratory
+  sector: lab
+- name: Callum W. Duncan
+  affiliation: Aegiq Ltd.
+  sector: industry
+- name: Esam El-Araby
+  affiliation: University of Kansas
+  sector: academia
+- name: Paolo Fittipaldi
+  affiliation: ColibriTD
+  sector: industry
+- name: Andrew Gallo
+  affiliation: GE Aerospace
+  sector: industry
+- name: Xinfeng Gao
+  affiliation: University of Virginia
+  sector: academia
+- name: Murali Gopalakrishnan Meena
+  affiliation: Oak Ridge National Laboratory
+  sector: lab
+- name: Ishan Gore
+  affiliation: GE Aerospace
+  sector: industry
+- name: Kalyana C. Gottiparthi
+  affiliation: Oak Ridge National Laboratory
+  sector: lab
+- name: Benjamin Jasperson
+  affiliation: University of Southern California
+  sector: academia
+- name: Sonika Johri
+  affiliation: Cascade Quantum
+  sector: industry
+- name: Seongmin Kim
+  affiliation: Oak Ridge National Laboratory
+  sector: lab
+- name: Xiantao Li
+  affiliation: Pennsylvania State University
+  sector: academia
+- name: Yunya Liu
+  affiliation: Georgia Institute of Technology
+  sector: academia
+- name: Chao Lu
+  affiliation: Oak Ridge National Laboratory
+  sector: lab
+- name: Pania Newell
+  affiliation: University of Utah
+  sector: academia
+- name: Caglar Oskay
+  affiliation: Vanderbilt University
+  sector: academia
+- name: Furkan Oz
+  affiliation: Oak Ridge National Laboratory
+  sector: lab
+- name: Melvina Quartey
+  affiliation: Rensselaer Polytechnic Institute
+  sector: academia
+- name: Pooja Rao
+  affiliation: NVIDIA Corporation
+  sector: industry
+- name: Siddhartha Srivastava
+  affiliation: Auburn University
+  sector: academia
+- name: In-Saeng Suh
+  affiliation: Oak Ridge National Laboratory
+  sector: lab
+- name: Krishnan Suresh
+  affiliation: University of Wisconsin–Madison
+  sector: academia
+- name: Yan Wang
+  affiliation: Georgia Institute of Technology
+  sector: academia
+- name: Lucy Zhang
+  affiliation: Rensselaer Polytechnic Institute
+  sector: academia
