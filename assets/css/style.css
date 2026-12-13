@@ -553,13 +553,30 @@ nav.primary a.current {
 .edition .status.upcoming { background: transparent; color: var(--accent); border-color: var(--accent); }
 .edition .status.archived { color: var(--ink-mute); }
 
-/* Opportunities list (opportunities/index.md): program name as the heading,
-   organization and eligibility below it, then description and deadline */
+/* Opportunities list (opportunities/index.md). Each section is collapsible
+   (closed by default); cards show everything: name, organization and
+   eligibility, description, deadline, and a button. */
+.prose h2.opp-section { font-weight: 600; }
+.opp-group > summary { list-style: none; cursor: pointer; }
+.opp-group > summary::-webkit-details-marker { display: none; }
+.opp-group > summary h2 { display: flex; align-items: baseline; gap: 0.5rem; }
+.opp-group > summary h2::after {
+  content: "▾";
+  margin-left: auto;
+  font-size: 1rem;
+  color: var(--ink-mute);
+  transition: transform 0.15s ease;
+}
+.opp-group:not([open]) > summary h2::after { transform: rotate(-90deg); }
+.opp-group > summary:hover h2, .opp-group > summary:hover h2::after { color: var(--accent); }
+.opp-count { font-size: 0.6em; font-weight: 400; color: var(--ink-mute); font-family: 'Inter', sans-serif; }
+.opp-top { margin: 1rem 0 0; font-size: 0.88rem; }
+
 .edition.opportunity { grid-template-columns: 1fr auto; align-items: start; padding: 1.4rem 0; }
 .opportunity .opp-title {
   font-family: 'Fraunces', serif;
   font-size: 1.15rem;
-  font-weight: 600;
+  font-weight: 700;
   line-height: 1.3;
   color: var(--ink);
 }
