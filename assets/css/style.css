@@ -563,7 +563,7 @@ nav.primary a.current {
 .opp-group > summary h2::after {
   content: "▾";
   margin-left: auto;
-  font-size: 1rem;
+  font-size: 1.4rem;
   color: var(--ink-mute);
   transition: transform 0.15s ease;
 }

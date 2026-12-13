@@ -195,6 +195,10 @@ avoid case-sensitivity problems on GitHub Pages.
 
 Markdown pages don't need this: the layout uses site-relative paths.
 
+Every stylesheet link ends in `?v={% raw %}{{ site.time | date: '%s' }}{% endraw %}`, the time
+of the site build, so browsers fetch the new stylesheet after each push
+instead of a cached copy. Keep it when adding a page.
+
 ### Adding members
 
 Members are listed in `_data/members.yml`. The Members page and the member
