@@ -79,14 +79,6 @@
   cycle: "Summer 2027: the priority date (November 15, 2026) has passed; open until positions are filled."
   description: Paid 10-week summer team research with ORNL and University of Tennessee researchers.
 
-- title: "Test program"
-  org: "Test org"
-  type: internship
-  level: "All"
-  url: "https://qc4pde.github.io/"
-  deadline: "2027-01-01"
-  cycle: "Applications usually due in January"
-
 # ---------- Fellowships ----------
 
 - title: Computational Science Graduate Fellowship (DOE CSGF)
