@@ -553,6 +553,18 @@ nav.primary a.current {
 .edition .status.upcoming { background: transparent; color: var(--accent); border-color: var(--accent); }
 .edition .status.archived { color: var(--ink-mute); }
 
+/* Opportunities list (opportunities/index.md): no year column, eligibility above the title */
+.edition.opportunity { grid-template-columns: 1fr auto; }
+.edition.opportunity .level {
+  display: block;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--accent);
+  margin-bottom: 0.35rem;
+}
+
 /* ---------- Two column intro ---------- */
 .two-col {
   display: grid;

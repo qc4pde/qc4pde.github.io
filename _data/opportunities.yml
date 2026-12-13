@@ -1,0 +1,152 @@
+# Internships, fellowships, postdocs and schools, shown on opportunities/index.md.
+#
+# Fields:
+#   title        Program name
+#   org          Who runs it
+#   type         internship | fellowship | postdoc | school
+#   level        Who can apply
+#   url          Official program or application page
+#   deadline     "YYYY-MM-DD", quoted. Shown as "Apply by ..." until it passes.
+#   cycle        Shown when there is no upcoming deadline: rolling, typical
+#                timing, or the most recent cycle. Keep it to what the
+#                program page says.
+#   description  One sentence
+#
+# Within each type, entries with an upcoming deadline are listed first,
+# soonest first. Suggestions arrive as issues labelled `opportunity`.
+# Last checked against the program pages: 2026-12-12.
+
+# ---------- Internships ----------
+
+- title: Science Undergraduate Laboratory Internships (SULI)
+  org: U.S. Department of Energy, Office of Science
+  type: internship
+  level: Undergraduates, recent graduates
+  url: https://science.osti.gov/wdts/suli
+  deadline: "2027-01-06"
+  cycle: Summer and semester terms; check the program page for the next deadline.
+  description: Paid, mentored research internships at 17 DOE national laboratories and facilities, for a 10-week summer or a semester.
+
+- title: Livermore Center for Quantum Science Summer Internship
+  org: Lawrence Livermore National Laboratory
+  type: internship
+  level: Undergraduate and graduate students
+  url: https://pls.llnl.gov/careers/internships/livermore-center-quantum-science-summer-internship
+  deadline: "2027-01-10"
+  cycle: Summer internship; check the program page for the next cycle.
+  description: Three-month paid summer internships on quantum computing and quantum sensing projects led by LLNL scientists.
+
+- title: Pathways to Computing Internship Program (PCIP)
+  org: Oak Ridge National Laboratory
+  type: internship
+  level: Students in computing and quantum computing programs
+  url: https://www.ornl.gov/internships/pcip/
+  deadline: "2027-01-29"
+  cycle: Summer only; check the program page for the next deadline.
+  description: Paid, mentored summer internships on ORNL computing teams, including quantum computing, for students who have not interned at ORNL before.
+
+- title: Research Student Internships (RSI)
+  org: Oak Ridge National Laboratory
+  type: internship
+  level: Undergraduate and graduate students, recent graduates
+  url: https://www.ornl.gov/internships/
+  deadline: "2027-02-25"
+  cycle: Check ORNL's internships page for the next deadline.
+  description: Paid, mentored research internships with ORNL scientists.
+
+- title: Pathways to Quantum Computing Internship Program (PQCIP)
+  org: Quantum Science Center, at Oak Ridge National Laboratory
+  type: internship
+  level: Graduate students at QSC partner institutions
+  url: https://www.qscience.org/pqcip/
+  deadline: "2026-11-04"
+  cycle: Most recent deadline November 4, 2026; check the program page for the next cycle.
+  description: A 10-week, paid, in-residence quantum computing research internship at ORNL with QSC mentors.
+
+- title: Graduate Research at ORNL
+  org: Oak Ridge National Laboratory
+  type: internship
+  level: Master's and PhD students
+  url: https://www.ornl.gov/internships/
+  cycle: Rolling; find an ORNL mentor before applying.
+  description: Extended, mentored research appointments at ORNL that support a thesis or dissertation.
+
+- title: Student Mentoring and Research Training (SMaRT) Internships
+  org: UT–Oak Ridge Innovation Institute
+  type: internship
+  level: Undergraduates
+  url: https://utorii.com/smart-internships/
+  cycle: "Summer 2027: the priority date (November 15, 2026) has passed; open until positions are filled."
+  description: Paid 10-week summer team research with ORNL and University of Tennessee researchers.
+
+# ---------- Fellowships ----------
+
+- title: Computational Science Graduate Fellowship (DOE CSGF)
+  org: Krell Institute, for DOE Office of Science and NNSA
+  type: fellowship
+  level: Senior undergraduates, first-year PhD students (U.S. citizens and permanent residents)
+  url: https://www.krellinst.org/csgf/
+  deadline: "2027-01-07"
+  cycle: Applications usually due in January; check the program page.
+  description: PhD fellowship for computational science, with a stipend, full tuition, and a 12-week practicum at a DOE laboratory.
+
+- title: Office of Science Graduate Student Research (SCGSR)
+  org: U.S. Department of Energy, Office of Science
+  type: fellowship
+  level: PhD students (U.S. citizens and permanent residents)
+  url: https://science.osti.gov/wdts/scgsr
+  cycle: "Next solicitation (tentative): opens February 2027, applications due May 2027."
+  description: Supports 3 to 12 months of PhD thesis research at a DOE laboratory with a lab collaborator.
+
+- title: Graduate Research Fellowship Program (GRFP)
+  org: U.S. National Science Foundation
+  type: fellowship
+  level: Early-career graduate students
+  url: https://www.nsf.gov/funding/initiatives/grfp
+  cycle: Applications due in October each year, by discipline.
+  description: Three years of support within a five-year fellowship for research-based STEM graduate degrees.
+
+- title: NVIDIA Graduate Fellowship
+  org: NVIDIA
+  type: fellowship
+  level: PhD students
+  url: https://research.nvidia.com/graduate-fellowships
+  cycle: "Last cycle: applications opened September 30 and closed October 30, 2026."
+  description: Up to $60,000 for PhD research in accelerated computing, including quantum computing, with a summer internship at NVIDIA.
+
+- title: Google PhD Fellowship
+  org: Google Research
+  type: fellowship
+  level: PhD students, nominated by their university
+  url: https://research.google/programs-and-events/phd-fellowship/
+  cycle: "Last cycle: nominations March 5 to April 30, 2026."
+  description: Supports PhD research in computer science and related areas, including quantum computing.
+
+- title: GEM Fellowship
+  org: National GEM Consortium
+  type: fellowship
+  level: Master's and PhD students in engineering and science
+  url: https://www.gemfellowship.org/
+  cycle: Check the program page for the next cycle.
+  description: Graduate fellowships with paid summer internships at member employers, including ORNL.
+
+# ---------- Postdocs ----------
+
+- title: Postdoctoral research at ORNL
+  org: Oak Ridge National Laboratory
+  type: postdoc
+  level: Recent PhDs
+  url: https://jobs.ornl.gov/go/Postdoctoral-Jobs/4537100/
+  cycle: Positions posted year-round.
+  description: Postdoctoral appointments, generally up to 24 months, across ORNL's research areas.
+
+# ---------- Schools ----------
+
+- title: Quantum Computing Summer School Fellowship
+  org: Los Alamos National Laboratory
+  type: school
+  level: Upper-division undergraduates, early graduate students
+  url: https://www.lanl.gov/engage/collaboration/internships/summer-schools/quantumschool
+  deadline: "2027-01-17"
+  cycle: Ten-week summer school; check the program page for the next deadline.
+  description: Ten weeks at LANL (June 7 to August 13, 2027) of lectures and mentored quantum computing research, with a $15,000 to $22,000 fellowship; open to U.S. and non-U.S. citizens.

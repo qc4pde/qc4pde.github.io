@@ -1,0 +1,65 @@
+name: Opportunity suggestion
+description: Suggest an internship, fellowship, postdoc position or school for the QC4PDE Opportunities page, or report an outdated one.
+title: "Opportunity: "
+labels: [opportunity]
+body:
+  - type: markdown
+    attributes:
+      value: >-
+        Use this form to suggest an opportunity for the
+        [QC4PDE Opportunities page](https://qc4pde.github.io/opportunities/),
+        or to report one that has changed. Anyone signed in to GitHub can
+        suggest, and the suggestion is public. Once a maintainer approves it,
+        the page is updated automatically. For a change or removal, give
+        the name exactly as it appears on the page and fill in only what
+        changes.
+  - type: dropdown
+    id: request_kind
+    attributes:
+      label: Kind of request
+      options:
+        - Add
+        - Change
+        - Remove
+      default: 0
+  - type: input
+    id: title
+    attributes:
+      label: Program or position name
+    validations:
+      required: true
+  - type: input
+    id: org
+    attributes:
+      label: Organization
+  - type: dropdown
+    id: type
+    attributes:
+      label: Type
+      options:
+        - Internship
+        - Fellowship
+        - Postdoc
+        - School or training
+  - type: input
+    id: level
+    attributes:
+      label: Who can apply
+      placeholder: e.g. Undergraduates, PhD students, recent PhDs
+  - type: input
+    id: link
+    attributes:
+      label: Official program or application page
+  - type: input
+    id: deadline
+    attributes:
+      label: Application deadline (YYYY-MM-DD), or "rolling"
+  - type: input
+    id: cycle
+    attributes:
+      label: Timing notes
+      description: Shown after the deadline passes, e.g. "Applications usually due in January."
+  - type: textarea
+    id: description
+    attributes:
+      label: Short description

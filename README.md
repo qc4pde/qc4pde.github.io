@@ -30,6 +30,8 @@ qc4pde.github.io/
 ├── _data/calendar.yml          ← Consortium calendar id, read by the meetings and join pages
 ├── _data/members.yml           ← Member list, read by the Members page and the landing page
 ├── members/index.md            ← Members, grouped by sector
+├── _data/opportunities.yml     ← Internships, fellowships, postdocs, schools
+├── opportunities/index.md      ← Opportunities page, read from the data file
 ├── charter/
 │   ├── index.md                ← Full charter
 │   └── summary.md              ← Executive summary
@@ -50,6 +52,7 @@ qc4pde.github.io/
 ├── _layouts/default.html       ← Layout for all Markdown pages
 ├── _includes/                  ← Copyright line, agenda-input button
 ├── .github/ISSUE_TEMPLATE/calendar-request.yml  ← Issue form for calendar event requests
+├── .github/ISSUE_TEMPLATE/opportunity-request.yml  ← Issue form for opportunity suggestions
 └── assets/
     ├── css/style.css           ← Shared stylesheet
     └── img/people/             ← Headshots
@@ -203,6 +206,45 @@ and institution counts on the landing page are built from it.
    `sector` (`academia`, `lab` for national and government laboratories, or
    `industry`). Write affiliations out in full and spelled the same way for
    everyone from that institution, so the institution count stays right.
+
+### Adding opportunities
+
+The Opportunities page lists internships, fellowships, postdoc positions
+and schools from `_data/opportunities.yml`. Changes come in through issues
+and are applied automatically once a maintainer approves them:
+
+1. Anyone clicks **Suggest an opportunity** on the page, which opens the
+   issue form in `.github/ISSUE_TEMPLATE/opportunity-request.yml`. The
+   issue is labelled `opportunity`. The form can add, change or remove an
+   entry.
+2. A maintainer (anyone with triage or write access) checks the program
+   page and adds the **`approved`** label.
+3. The workflow `.github/workflows/opportunity.yml` runs
+   `.github/scripts/opportunity.py`. It edits the data file, commits the
+   change to `main`, asks GitHub Pages to rebuild, comments on the issue
+   with a link to the commit, and closes the issue. The page updates a few
+   minutes later. If the form can't be used (a bad date, a missing field,
+   a name that doesn't match), it comments with the reason instead; edit
+   the issue, then remove and re-add `approved`.
+
+The label is the review, so check the program page before adding it. To
+undo a change, revert its commit (the issue comment links to it).
+
+Field notes for manual edits:
+
+- Give `deadline` as a quoted date (`"2027-01-06"`). Until it passes, the
+  entry shows "Apply by ..." and sorts to the top of its group.
+- Give `cycle` for what to show once the deadline has passed, or for
+  rolling programs. Write only what the program page says.
+- Add important deadlines to the consortium calendar too.
+
+One-time setup: create the `opportunity` and `approved` labels. If `main`
+has branch protection that blocks direct pushes, the workflow can't
+commit; it needs to be allowed to bypass it.
+
+To test the script locally without git or GitHub, save an issue body to a
+file and run `python3 .github/scripts/opportunity.py --dry-run body.md`; it
+prints the edited data file.
 
 ### Member photos
 

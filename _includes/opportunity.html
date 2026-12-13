@@ -1,0 +1,11 @@
+{%- comment -%}
+One opportunity card. Pass the entry as `o` and today's date as `today`:
+include opportunity.html o=entry today=today
+{%- endcomment -%}
+{%- assign o = include.o -%}
+{%- assign open = false -%}
+{%- if o.deadline and o.deadline >= include.today -%}{%- assign open = true -%}{%- endif -%}
+<div class="edition opportunity">
+<div class="ed-meta"><span class="level">{{ o.level }}</span><strong>{{ o.title }}</strong><br>{{ o.org }}<br>{{ o.description }}<br>{% if open %}<strong>Apply by {{ o.deadline | date: "%B %-d, %Y" }}</strong>{% elsif o.cycle %}<em>{{ o.cycle }}</em>{% else %}<em>Check the program page for the next cycle.</em>{% endif %}</div>
+<div><a href="{{ o.url }}" class="status {% if open %}upcoming{% else %}archived{% endif %}" target="_blank" rel="noopener">{% if open %}Apply ↗{% else %}Details ↗{% endif %}</a></div>
+</div>

@@ -1,0 +1,31 @@
+name: Apply approved opportunity
+
+# When an issue labelled `opportunity` gets the `approved` label, apply the
+# suggestion to _data/opportunities.yml, commit it to main, and close the
+# issue. Only people with triage or write access can add labels.
+
+on:
+  issues:
+    types: [labeled]
+
+permissions:
+  contents: write
+  issues: write
+  pages: write
+
+# One at a time, so two approvals can't race to push to main.
+concurrency:
+  group: opportunity
+
+jobs:
+  propose:
+    if: >-
+      github.event.label.name == 'approved' &&
+      contains(github.event.issue.labels.*.name, 'opportunity')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: Apply the suggestion to main
+        run: python3 .github/scripts/opportunity.py
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
