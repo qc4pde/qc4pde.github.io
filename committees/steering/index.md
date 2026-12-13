@@ -16,6 +16,8 @@ The co-chairs of the Steering & Outreach Committee also serve as the co-chairs f
 
 Working meetings are open to anyone: [get the Zoom link](../../meetings/join.html#steering) (complete a quick CAPTCHA).
 
+Agendas and minutes: [Steering & Outreach meetings](meetings/index.md)
+
 
 ## Purpose 
 

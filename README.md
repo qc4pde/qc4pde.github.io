@@ -118,6 +118,21 @@ Each committee page has a **Status** section linking to dated update docs
 each update and link it from both the committee page and that meeting's
 agenda.
 
+### Committee meetings
+
+Each committee can keep its own agendas and minutes in
+`committees/<committee>/meetings/`, with an `index.md` table like the main
+Meetings page (see `committees/steering/meetings/`). Link that page from
+the committee page's Meetings section. Committee agendas don't affect the
+Meetings page's "Latest meeting agenda" button, which only looks at the
+top-level `meetings/` folder.
+
+Agenda input works as for consortium meetings: open a **Meeting agenda
+input** issue in the forum (name the committee in the title and mention
+its team, e.g. `@qc4pde/steering`), then set `meeting_agenda_issue` in the
+agenda's front matter. If the date isn't settled, use a tentative date in
+the file names and rename them later.
+
 ### Changing the Zoom links
 
 `meetings/join.html` lists every meeting's Zoom details behind one CAPTCHA.
