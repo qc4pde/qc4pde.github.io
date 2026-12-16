@@ -12,4 +12,4 @@ CAPTCHA). Meeting times are on the consortium calendar on the
 
 | Meeting                         | Agenda                       | Minutes                        |
 | ------------------------------- | ---------------------------- | ------------------------------ |
-| Thu 2026-12-17 (tentative)      | [agenda](2026-12-17-agenda.md) | [minutes](2026-12-17-minutes.md) |
+| Thu 2026-12-17, 4–5 pm ET       | [agenda](2026-12-17-agenda.md) | [minutes](2026-12-17-minutes.md) |
